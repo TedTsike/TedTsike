@@ -20,4 +20,4 @@ Connect with me:
 * LinkedIn: [Ted Andrew Eyram Tsike](https://www.linkedin.com/in/eyram-tsike-032430193)
 * GitHub: [TedTsike](https://github.com/TedTsike)
 * Email: [tedtsike123@gmail.com](mailto:tedtsike123@gmail.com)
-* Google Scholar: [Tsike Ted Andrew Eyram](https://scholar.google.com/citations?user=2tdAs5YAAAAJ).
+* Google Scholar: [Tsike Ted Andrew Eyram](https://scholar.google.com/citations?user=2tdAs5YAAAAJ)
