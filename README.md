@@ -15,6 +15,12 @@ Current Interests:
 Technologies:
 Python | SQL | TensorFlow | Scikit-Learn | MATLAB | Git | Machine Learning | Data Visualization
 
+## Selected public projects
+
+- [Tema Port cargo throughput forecasting](https://github.com/TedTsike/tema-port-cargo-throughput-prediction) — monthly forecasting using maritime operational and macroeconomic data.
+- [Vehicle-part segmentation](https://github.com/TedTsike/car-parts-segmentation-yolov8-yolov11) — comparison of YOLOv8n-seg and YOLO11n-seg, including image-corruption robustness.
+- [Titanic survival prediction](https://github.com/TedTsike/Titanic_EDA_ML) — reproducible machine learning example with training-only preprocessing, held-out evaluation and automated tests.
+
 Connect with me:
 * Website: [Ted Andrew Tsike](https://ted.tedtsike.workers.dev)
 * LinkedIn: [Ted Andrew Eyram Tsike](https://www.linkedin.com/in/eyram-tsike-032430193)
